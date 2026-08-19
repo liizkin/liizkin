@@ -24,7 +24,7 @@ LLM-based Telegram-бот с гибридным поиском и RAG.
 - Langfuse для мониторинга;
 - CI/CD с GitHub Actions.
 
-[Repository →]([https://github.com/AI-agent-team-2/data-science-])
+[Repository →](https://github.com/AI-agent-team-2/data-science-)
 
 #### Insurance Claim Prediction
 
